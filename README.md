@@ -1,5 +1,7 @@
 # Outlier Detector: ML API with W&B and Vercel
 
+![Python](https://img.shields.io/badge/Python-3.10-3776AB?logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-0.163.0-009688?logo=fastapi&logoColor=white) ![Starlette](https://img.shields.io/badge/Starlette-1.10.0-EE2B2B) ![uvicorn](https://img.shields.io/badge/uvicorn-0.54.0-499848) ![pytest](https://img.shields.io/badge/pytest-in_use-0A9EDC?logo=pytest&logoColor=white) ![pylint](https://img.shields.io/badge/pylint-in_use-yellow) ![pandas](https://img.shields.io/badge/pandas-3.1.1-150458?logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-2.5.4-013243?logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.9.1-F7931E?logo=scikitlearn&logoColor=white) ![Weights and Biases](https://img.shields.io/badge/Weights_and_Biases-0.31.0-FFBE00) ![yfinance](https://img.shields.io/badge/yfinance-1.8.0-400080) ![requests](https://img.shields.io/badge/requests-2.34.2-2CA5E0) ![Pydantic](https://img.shields.io/badge/Pydantic-2.14.3-E92063?logo=pydantic&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-deploy-000000?logo=vercel&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI-2088FF?logo=githubactions&logoColor=white)
+
 An API for **training and serving** a detector of atypical trading days on
 stock prices. The model is an **Isolation Forest** (scikit-learn) trained on
 log returns, volume, the return in excess of the Ibovespa, and a flag for
